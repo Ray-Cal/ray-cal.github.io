@@ -1,0 +1,8 @@
+# RayCal: Target-Free Camera Calibration from Video
+
+> This short domain points to the canonical RayCal research project. The canonical guide below is maintained alongside the published results.
+
+- [Project page](https://calibrate-everything.github.io/RayCal/)
+- [Canonical research guide](https://calibrate-everything.github.io/RayCal/llms.txt)
+- [Results and experimental conditions](https://calibrate-everything.github.io/RayCal/results.json)
+- [Citation](https://calibrate-everything.github.io/RayCal/citation.bib)
